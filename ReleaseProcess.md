@@ -18,7 +18,7 @@ Once the `release-x.y` branch is created, the version is incremented in the bran
 
 ## Release candidates
 
-Once the branch is considered stable enough for release, it can be tagged (by git) as `vx.y.0-rc1` and released (as described in [the release actions](ReleaseActions)). Users are informed of this release and can test it if they want. If blocking bugs are discovered, a new release candidate is released (`vx.y.0-rc1`), etc.
+Once the branch is considered stable enough for release, it can be tagged (by git) as `vx.y.0-rc1` and released (as described in [the release actions](ReleaseActions)). Users are informed of this release and can test it if they want. If blocking bugs are discovered, a new release candidate is released (`vx.y.0-rc2`), etc.
 
 ## Final release
 
