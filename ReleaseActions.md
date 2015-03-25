@@ -13,6 +13,7 @@ If the version is a real release (not a release candidate), the `CHANGELOG.md` f
 Once the version is correctly set in the repository, the commit representing the release must be tagged as `vx.y.z`: 
 
     git tag -a vx.y.z -m 'Releasing version x.y.z'
+    git push --tags
 
 ### Source tarball
 
