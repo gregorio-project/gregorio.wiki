@@ -1,5 +1,5 @@
 Welcome to the gregorio wiki!
 
-This wiki is targetted mainly at developpers, users should try the [main website](http://home.gna.org/gregorio/) for help.
+This wiki is targetted mainly at developpers, users should try the [main website](http://gregorio-project.github.io/) for help.
 
  * [Release Process](ReleaseProcess): description of the release process (with subtopics)
