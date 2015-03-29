@@ -8,6 +8,10 @@ These actions are mandatory for every release (including minor ones), and are to
 
 If the version is a real release (not a release candidate), the `CHANGELOG.md` file must be updated, and with it the `debian/changelog` file (this file has a very specific format, please be careful). If incompatible changes appeared, `UPGRADE.md` must be updated too.
 
+### Reference guide upload
+
+Build the reference guide: `make doc` in the `doc/` directory. Then upload the generated pdf to the release page.
+
 ### Tagging
 
 Once the version is correctly set in the repository, the commit representing the release must be tagged as `vx.y.z`: 
