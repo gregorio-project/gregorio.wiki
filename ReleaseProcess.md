@@ -14,7 +14,15 @@ Gregorio uses the [Gitflow workflow](https://www.atlassian.com/git/tutorials/com
 
 ## Version Updates
 
-Once the `release-x.y` branch is created, the version is incremented in the branch, through `VersionManager.py`. The new version is `x.y.0-rc1`.
+Version changes are only made in `release-x.y` or `hotfix-x.y.z+1` branches. No changes are to be made in the `develop` branch, this branch tracks the latest version in the `master` or `release-x.y` branches.
+
+### `release-x.y` branches
+
+Once the `release-x.y` branch is created, the version is incremented in the branch, using `VersionManager.py` with either `-m` or `-e` to increment the major or minor number respectively. The new version is `x.y.0-beta`.
+
+### `hotfix-x.y.z+1` branches
+
+Once the `hotfix-x.y.z+1` branch is created, the version is incremented in the branch, using `VersionManager.py -p`. The new version is `x.y.z+1`.
 
 ## Release candidates
 
