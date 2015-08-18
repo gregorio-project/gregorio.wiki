@@ -1,6 +1,6 @@
 This page describes the process of release. It should be carefully studied before attempting to release a Gregorio version.
 
-This page describes the general release process, for technical details, see [the release actions](ReleaseActions).
+This page describes the general release process, for technical details, see [the release actions](../Release-Actions).
 
 ## The release cycle
 
@@ -26,11 +26,13 @@ Once the `hotfix-x.y.z+1` branch is created, the version is incremented in the b
 
 ## Release candidates
 
-Once the branch is considered stable enough for release, it can be tagged (by git) as `vx.y.0-rc1` and released (as described in [the release actions](ReleaseActions)). Users are informed of this release and can test it if they want. If blocking bugs are discovered, a new release candidate is released (`vx.y.0-rc2`), etc.
+Once the branch is considered stable enough for release, it can be tagged (by git) as `vx.y.0-rc1` and released (as described in [the release actions](../Release-Actions)). Users are informed of this release and can test it if they want. If blocking bugs are discovered, a new release candidate is released (`vx.y.0-rc2`), etc.
 
 ## Final release
 
 Once the blocking bugs are fixed, the `vx.y.0` version is released. The `release-x.y` git branch is merged into `master` and `develop`.
+
+After the merge of a major or minor release, it is advisable to step deprecated and obsolete functions along the [deprecation path](../Deprecation-Process) in the develop branch right away.  This ensures that new deprecations will not get mixed in with the old ones which need to be advanced prior to the next release.
 
 ## Bug fix releases
 
