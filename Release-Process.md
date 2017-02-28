@@ -6,7 +6,7 @@ This page describes the general release process, for technical details, see [the
 
 Gregorio uses [Semantic Versioning](http://semver.org/). A priori, major releases are not maintained after a new major release is out. This means that, for instance, when `4.0` is released officially, `3.X` becomes obsolete and support for stops.
 
-It seems a good practice to release every month, if user-impacting changes occured in the repository.
+It seems a good practice to release every few months, if user-impacting changes have occured in the repository.
 
 ## Git workflow
 
@@ -16,9 +16,13 @@ Gregorio uses the [Gitflow workflow](https://www.atlassian.com/git/tutorials/com
 
 Version changes are only made in `release-x.y` or `hotfix-x.y.z+1` branches. No changes are to be made in the `develop` branch, this branch tracks the latest version in the `master` or `release-x.y` branches.
 
+### Extended betas
+
+In some cases, new features may require an extended beta period in order to iron out possible kinks "in the wild."  In this case, these extended beta releases are created directly on the `develop` branch and their creation does not feature lock the release.  Once the feature set has stabalized, then the `release-x.y` branch is created and betas (or release candidates) continue there.
+
 ### `release-x.y` branches
 
-Once the `release-x.y` branch is created, the version is incremented in the branch, using `VersionManager.py` with either `-m` or `-e` to increment the major or minor number respectively. The new version is `x.y.0-beta`.
+Once the `release-x.y` branch is created, the version is incremented in the branch, using `VersionManager.py` with either `-m` or `-e` to increment the major or minor number respectively. The new version is `x.y.0-beta1`.
 
 ### `hotfix-x.y.z+1` branches
 
@@ -32,7 +36,9 @@ Once the branch is considered stable enough for release, it can be tagged (by gi
 
 Once the blocking bugs are fixed, the `vx.y.0` version is released. The `release-x.y` git branch is merged into `master` and `develop`.
 
-After the merge of a major or minor release, it is advisable to step deprecated and obsolete functions along the [deprecation path](../Deprecation-Process) in the develop branch right away.  This ensures that new deprecations will not get mixed in with the old ones which need to be advanced prior to the next release.
+## Post release
+
+In order to ensures that new deprecations will not get mixed in with the old ones which need to be advanced prior to the next release,  after the merge of a major or minor release it is advisable to create a deprecation branch and step deprecated and obsolete functions along the [deprecation path](../Deprecation-Process) right away.  A separate commit should be made on this branch for steps that would happen only a major release.  In this fashion those changes can be reversed should the next release turn out to be a minor release.
 
 ## Bug fix releases
 
