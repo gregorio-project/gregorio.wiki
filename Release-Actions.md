@@ -4,6 +4,10 @@
 
 These actions are mandatory for every release (including minor ones), and are to be performed before the release is built.
 
+### Update Version Number
+
+Run `VersionManager.py` with the appropriate settings to update the version number.
+
 ### Documentation updates
 
 If the version is a real release (not a release candidate), the `CHANGELOG.md` file must be updated, combining the beta and release candidate changes into a single section, and with it the `debian/changelog` file (this file has a very specific format, please be careful). If incompatible changes appeared, `UPGRADE.md` must be updated too.
