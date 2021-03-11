@@ -10,15 +10,21 @@ It seems a good practice to release every few months, if user-impacting changes 
 
 ## Git workflow
 
-Gregorio uses the [Gitflow workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow/). All developments take place in separate branches, and once they are ready for a release, they are merged in the `develop` branch. Once a release is decided, a new `release-x.y` branch is created, based on the `develop` branch. New features continue to arrive in `develop`, but are not merged into `release-x.y`.
+Gregorio uses the [Gitflow workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow/). All developments take place in separate branches, and once they are ready for a release, they are merged in the `develop` or `ctan` branch.  Developments which only alter the tex (and lua) files and which do not require a major release (change to x+1.0.0) are allowed on the `ctan` branch.  All other development should be against the `develop` branch.
+
+During the course of the year, new releases which can be uploaded to CTAN are made off the `ctan` branch.
+
+Each year, in either January or February, a new release based on the `develop` branch can be made.  This release should not be uploaded to CTAN until the TeX Live pretest is announced, at which point it should be uploaded with a note that it is specifically for the pretest and should not be added to the current year TeX Live.
+
+Once a release is decided, a new `release-x.y` branch is created, based on the `develop` or `ctan` branch. New features continue to arrive on those branches, but are not merged into `release-x.y`.
 
 ## Version Updates
 
-Version changes are only made in `release-x.y` or `hotfix-x.y.z+1` branches. No changes are to be made in the `develop` branch, this branch tracks the latest version in the `master` or `release-x.y` branches.
+Version changes are only made in `release-x.y` or `hotfix-x.y.z+1` branches. No changes are to be made in the `develop`, `ctan`, or `master` branches.
 
 ### Extended betas
 
-In some cases, new features may require an extended beta period in order to iron out possible kinks "in the wild."  In this case, these extended beta releases are created directly on the `develop` branch and their creation does not feature lock the release.  Once the feature set has stabalized, then the `release-x.y` branch is created and betas (or release candidates) continue there.
+In some cases, new features may require an extended beta period in order to iron out possible kinks "in the wild."  In this case, these extended beta releases can be created directly on the `develop` branch and their creation does not feature lock the release.  Once the feature set has stabalized, then the `release-x.y` branch is created and betas (or release candidates) continue there.
 
 ### `release-x.y` branches
 
@@ -34,7 +40,7 @@ Once the branch is considered stable enough for release, it can be tagged (by gi
 
 ## Final release
 
-Once the blocking bugs are fixed, the `vx.y.0` version is released. The `release-x.y` git branch is merged into `master` and `develop`.
+Once the blocking bugs are fixed, the `vx.y.0` version is released. The `release-x.y` git branch is merged into `master`, `develop`, and `ctan`.
 
 ## Post release
 

@@ -51,8 +51,9 @@ This step will also create the Reference Manual pdfs (`GregorioRef.pdf` and `Gre
 
 ### CTAN upload
 
-If the release will be uploaded to CTAN (the release is the one designated for that year's TeXLive release or is a bug fix thereunto which only effects the tex files), then run `make ctan` in the root directory of the repository to create the zip archive for uploading.  This file does not get uploaded to the release page on GitHub, but to the CTAN archives using [this page](https://www.ctan.org/upload).
+If the release will be uploaded to CTAN (the release is the one designated for that year's TeXLive release or is a bug fix thereunto which only effects the tex files), then run `make ctan` in the root directory of the repository to create the zip archive for uploading.  This file does not get uploaded to the release page on GitHub, but to the CTAN archives using [this page](https://www.ctan.org/upload).  If you have ctan-o-mat installed, you can also upload it using the ctan-upload.sh script.  This script takes two arguments: the release announcement and the note for the CTAN and TeX Live maintainers.
 
+**Note:** When uploading to CTAN, be sure to include a note for the CTAN and TeX Live maintainers if the release is for the TeX Live pretest and should not be added to the current year's version of TeX Live.
 
 ### macOS package(s)
 
