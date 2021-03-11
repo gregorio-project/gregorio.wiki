@@ -53,9 +53,10 @@ This step will also create the Reference Manual pdfs (`GregorioRef.pdf` and `Gre
 
 If the release will be uploaded to CTAN (the release is the one designated for that year's TeXLive release or is a bug fix thereunto which only effects the tex files), then run `make ctan` in the root directory of the repository to create the zip archive for uploading.  This file does not get uploaded to the release page on GitHub, but to the CTAN archives using [this page](https://www.ctan.org/upload).
 
-### OSX package(s)
 
-OSX packages can be built with 100% free software, but must be built on a Mac, so if no developper has access to a Mac, this step can be skipped (and help asked on the list). See [the readme](https://github.com/gregorio-project/gregorio/tree/master/macosx/README.md) for details on the build.  If they are built, then the Mac installer and uninstaller should be uploaded to the release page on GitHub.
+### macOS package(s)
+
+macOS packages can be built with 100% free software, but must be built on a Mac, so if no developper has access to a Mac, this step can be skipped (and help asked on the list). See [the readme](https://github.com/gregorio-project/gregorio/tree/master/macosx/README.md) for details on the build.  If they are built, then the Mac installer and uninstaller should be uploaded to the release page on GitHub.
 
 ### Windows installer
 
