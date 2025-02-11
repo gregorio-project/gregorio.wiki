@@ -57,11 +57,11 @@ If the release will be uploaded to CTAN (the release is the one designated for t
 
 ### macOS package(s)
 
-macOS packages can be built with 100% free software, but must be built on a Mac, so if no developper has access to a Mac, this step can be skipped (and help asked on the list). See [the readme](https://github.com/gregorio-project/gregorio/tree/master/macosx/README.md) for details on the build.  If they are built, then the Mac installer and uninstaller should be uploaded to the release page on GitHub.
+macOS packages can be built with 100% free software, but must be built on a Mac, so if no developper has access to a Mac, this step can be skipped (and help asked on the list). See [the readme](https://github.com/gregorio-project/gregorio/tree/master/macosx/mac_README.md) for details on the build.  If they are built, then the Mac installer and uninstaller should be uploaded to the release page on GitHub.
 
 ### Windows installer
 
-The Windows installer can be built with 100% free softwares (Mingw, Wine, InnoSetup) on any flavor of Linux, and thus it seems fair to ask for all releases to contain it. See [the readme](https://github.com/gregorio-project/gregorio/tree/master/windows/README.md) for details on the build. Bugs found in the installer can lead to a new release.  This installer should be renamed to indicate the version of Gregorio (`gregorio-x_y_z-setup.exe`) before it is uploaded to the release page on GitHub.
+The Windows installer can be built with 100% free softwares (Mingw, Wine, InnoSetup) on any flavor of Linux, and thus it seems fair to ask for all releases to contain it. See [the readme](https://github.com/gregorio-project/gregorio/tree/master/windows/windows_README.md) for details on the build. Bugs found in the installer can lead to a new release.  This installer should be renamed to indicate the version of Gregorio (`gregorio-x_y_z-setup.exe`) before it is uploaded to the release page on GitHub.
 
 ### Supplemental Fonts
 
